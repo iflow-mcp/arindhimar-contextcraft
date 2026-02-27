@@ -261,6 +261,10 @@ def explain_stock(stock_id: str) -> dict:
     return explanation
 
 
-if __name__ == "__main__":
+def main():
+    """Entry point for the MCP server."""
     mcp.run()
 
+
+if __name__ == "__main__":
+    main()

@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-contextcraft"
+name = "iflow-mcp_arindhimar-contextcraft"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -9,4 +9,22 @@ dependencies = [
     "kiteconnect",
     "python-dotenv",
     "requests"
+]
+
+[project.scripts]
+contextcraft = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.hatch.build]
+exclude = [
+  "/.github",
+  "/.gitignore",
+  "/docs",
+  "/tests",
 ]
